@@ -1,5 +1,11 @@
 # Decisions
 
+## 30/11/2026: DUGOUT
+- **Card-game mechanics in the Boffin style, not a copy of any existing game's look.** Adam asked for "football Balatro". The loop (poker-style hands, score = base × multiplier, targets, a shop of modifiers) is a genre; the names, staff, twists, numbers and art are all our own, in the Floodlights skin.
+- **Its own page, not a view inside index.html.** It shares no state with the quiz (no XP, no Supabase), so a separate `dugout.html` keeps it off the main bundle and can't break league mode. It reads `data.js` and `kits.js` only.
+- **Card number = fame rank within the club**, 14 for the best known. It's a game value, never shown as a rating or stat. Club membership is any spell in `data.js` (club or season spells).
+- **Balance numbers are guesses to tune by playing** (`DG` and `HANDS` at the top of `src/dugout.js`). Targets 250 → 52,000 over eight matchdays.
+
 ## 17/11/2026: the 1X2 database
 - **The database is a build input, never shipped.** `data-pipeline/db/football.db.gz` (17 MB) → `node --no-warnings data-pipeline/db/build.mjs` → small chunks in `data/x/`, loaded in the background for the player's division (`src/dbx.js`). Every mode keeps its old maker as the fallback; `config.js` `useDb: false` is the one-line rollback.
 - **Seeds say whether the database is in play** (`qvx()` in match.js adds an `x`). Without that, two players with different downloads would build different questions from one seed and ghosts would replay the wrong ones. Not-yet-loaded devices build exactly what they built before.

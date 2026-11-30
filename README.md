@@ -49,6 +49,7 @@ Players get a "New version ready, tap to refresh" toast. Nothing takes over mid-
 | `src/match.js` | The match engine: league, cup, training; verdict and full-time screens. `QV` lives here |
 | `src/grid.js` | The Daily Grid |
 | `src/chain.js` | Chain Reaction, the daily 30-second team-mate chain |
+| `dugout.html`, `src/dugout.js`, `src/dugout.css` | DUGOUT, the card game (standalone page; reads data.js + kits.js; balance in `DG`) |
 | `src/screens.js` | Header, tabs, home, league, album, stats, sheets |
 | `src/events.js` | Account actions, the name box, the click handler |
 | `src/extras.js` | Share cards, season stakes, Club Wars, question log, theme of the day, haptics |

@@ -31,6 +31,7 @@ Full map and data model in README.md. Judgment calls in DECISIONS.md; what's blo
 - `data-pipeline/`: build-time only. `node --no-warnings data-pipeline/run.mjs` → fetch, SQLite build, generate + reports. Weekly GitHub Action opens a PR, never pushes main.
 - `kits.js`: `BOFFIN_KITS`, home shirts for the sticker clubs (sourced, see header); `kitFor`/`kitSVG` in stickers.js pick the era and draw it.
 - `sticker-pages.js`: album pages, rebuilt 14/11/2026 by `node tools/rebuild-sticker-pages.js` from hand-picked tiers in `tools/sticker-picks.json` (Gold = club legends). Frozen again: any reshuffle must bump `PAGES_V` in stickers2.js (removed stickers become tokens). STICKER-PAGES.md lists every page.
+- `dugout.html` + `src/dugout.js` + `src/dugout.css`: DUGOUT, a standalone roguelike card game with real players as cards (30/11/2026). Own page, own localStorage save (`dugout.run`), no link to S or Net. Balance in `DG`/`HANDS`/`STAFF`. Home tile `dugoutTile()` in screens.js.
 - `src/net.js`: `Net` over three backends (supabase / claude artifact db / local). Sync is pull-merge-push. Features needing `supabase/002_additions.sql` fail soft.
 - `src/boot.js`: start-up, service worker, "New version ready" toast.
 - `data/x/`: GENERATED chunks from `data-pipeline/db/build.mjs` (football.db.gz → JSON). Never hand-edit. Source switches (FPL, engsoccerdata) in `data-pipeline/db/config.mjs`. Cached by sw.js as they're fetched.

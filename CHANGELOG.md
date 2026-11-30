@@ -1,5 +1,13 @@
 # Changelog
 
+## 30/11/2026: DUGOUT, the card game
+- **New game, `dugout.html`**, linked from the home screen tiles. A roguelike deck-builder: 52 real players (your club's
+  top thirteen plus three random clubs), numbered 2–14 by how well known they are. Play up to five to make football hands
+  (Partnership, Hat-trick, Passing Move, Club Colours, Sell-Out, Tiki-Taka...), score Attack × Form, beat the target.
+- **Eight matchdays, Sunday League to The Final**, three fixtures each (Cup Tie, League Match, Derby Day with a twist),
+  then endless mode. Transfer window between fixtures: 31 backroom staff, hand drills, 8 tactics, scouting trips.
+- Same Floodlights look. Saves on the device only (localStorage). Cached offline by sw.js.
+
 ## 17/11/2026: the 1X2 football database
 - **Eight modes now run on a much bigger set of real data** (when it has loaded; otherwise exactly as before): Exact Score (13,266 Premier League matches, 1992 on), Hidden Row and In Order (every final table 1992-93 to 2025-26, with the deductions right), Ever Team-mates (1,390 pairs from who actually shared a pitch since 2016-17), Six Degrees (224 looked-up puzzles, nothing searched on the phone), Who Bought Him (about 9,000 moves), Spot the Fake (about 2,000 careers), Flag XI (146 most-used XIs).
 - **The Grid** accepts anyone the database knows played for both clubs, and a third of league Grid cells are new club pairs.

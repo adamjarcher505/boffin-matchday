@@ -51,7 +51,7 @@ function renderHome() {
       : Net.checked && !Net.ready
         ? `<div class="panel pad"><p class="note"><b>Playing offline.</b> Your progress saves on this device, but your results won't show in your mates' tables and your opponents are house sides. Share your result after a match to show off.</p></div>`
         : "";
-  const pTiles = `<div class="tiles2">${cupTile()}${gridTile()}${chainTile()}${sotdTile()}</div>`;
+  const pTiles = `<div class="tiles2">${cupTile()}${gridTile()}${chainTile()}${sotdTile()}${dugoutTile()}</div>`;
   const pTrain = `<div class="hd"><h2>Training ground</h2><span class="eyebrow">No table, small XP</span></div>
   <div class="trgrid">${Object.keys(TYPES)
     .filter(k => k !== "gboot" || DBX.ready(tierOf(S.div)))
@@ -359,4 +359,9 @@ function gridTile() {
   return `<button class="panel tile2 gridt" data-act="go" data-v="grid"><span class="eyebrow">Daily Grid · No. ${gridNo()}</span><b>${done ? gridScore(g) + "%" : g ? g.left + " left" : "Nine squares"}</b><span class="sub">${
     done ? got + " of 9. New grid at midnight." : g ? got + " in. Finish the job." : "Same grid for everyone."
   }</span><div class="minig">${Array.from({ length: 9 }, (_, k) => `<i class="${g && g.c[k] ? "on" : ""}"></i>`).join("")}</div><span class="more">${done ? "See it ›" : "Play ›"}</span></button>`;
+}
+
+/* 30/11/2026: DUGOUT, the card game. Its own page (dugout.html), so it opens as a link rather than a view */
+function dugoutTile() {
+  return `<a class="panel tile2 chaint dugt" href="dugout.html"><span class="ct"><span class="eyebrow">Dugout · the card game</span><span class="sub">Real players for cards. Build a squad, beat the target, survive eight matchdays.</span><span class="more">Play ›</span></span><b class="big">52</b></a>`;
 }

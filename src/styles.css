@@ -1075,3 +1075,6 @@ tr[data-act]:not(.me):hover td{background:rgba(255,255,255,.03)}
 .pinmap .leaflet-control-attribution { font-size: 9px; }
 /* 17/11/2026: on short phones (375×667, 375×400) the map pushed the question screen 18-22px past the bottom: a smaller map there */
 @media (max-height: 720px) { .pinmap { height: calc(44vh - 40px); } }
+/* 30/11/2026: home tile for DUGOUT (dugout.html) */
+a.tile2{color:inherit;text-decoration:none}
+.dugt .big{color:var(--text)}
