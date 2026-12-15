@@ -1,7 +1,7 @@
 {
- "asOf": "2026-11-14",
+ "asOf": "2026-12-15",
  "note": "Facts the pipeline would not publish: sources disagree, or only one source has them. Nothing here ships.",
- "count": 121,
+ "count": 123,
  "items": [
   {
    "template": "score",
@@ -193,20 +193,20 @@
   },
   {
    "template": "nationality",
-   "key": "Q1438500",
+   "key": "Q1435000",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "Ian Taylor",
+    "player": "Jamie Clapham",
     "wikidata": "United Kingdom",
     "datajs": "England"
    }
   },
   {
    "template": "nationality",
-   "key": "Q1435000",
+   "key": "Q1438500",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "Jamie Clapham",
+    "player": "Ian Taylor",
     "wikidata": "United Kingdom",
     "datajs": "England"
    }
@@ -323,16 +323,6 @@
   },
   {
    "template": "nationality",
-   "key": "Q2458070",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Lee Hughes",
-    "wikidata": "United Kingdom",
-    "datajs": "England"
-   }
-  },
-  {
-   "template": "nationality",
    "key": "Q246651",
    "reason": "Wikidata and data.js disagree",
    "detail": {
@@ -353,12 +343,32 @@
   },
   {
    "template": "nationality",
+   "key": "Q2458070",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Lee Hughes",
+    "wikidata": "United Kingdom",
+    "datajs": "England"
+   }
+  },
+  {
+   "template": "nationality",
    "key": "Q2703910",
    "reason": "Wikidata and data.js disagree",
    "detail": {
     "player": "Brian Deane",
     "wikidata": "United Kingdom",
     "datajs": "England"
+   }
+  },
+  {
+   "template": "nationality",
+   "key": "Q2756563",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Ruel Fox",
+    "wikidata": "United Kingdom",
+    "datajs": "Montserrat"
    }
   },
   {
@@ -373,12 +383,12 @@
   },
   {
    "template": "nationality",
-   "key": "Q2756563",
+   "key": "Q2964791",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "Ruel Fox",
+    "player": "Chris Makin",
     "wikidata": "United Kingdom",
-    "datajs": "Montserrat"
+    "datajs": "England"
    }
   },
   {
@@ -409,16 +419,6 @@
     "player": "Bebé",
     "wikidata": "Portugal",
     "datajs": "Cape Verde"
-   }
-  },
-  {
-   "template": "nationality",
-   "key": "Q2964791",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Chris Makin",
-    "wikidata": "United Kingdom",
-    "datajs": "England"
    }
   },
   {
@@ -473,6 +473,16 @@
   },
   {
    "template": "nationality",
+   "key": "Q3206955",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Michael Ricketts",
+    "wikidata": "United Kingdom",
+    "datajs": "England"
+   }
+  },
+  {
+   "template": "nationality",
    "key": "Q3189086",
    "reason": "Wikidata and data.js disagree",
    "detail": {
@@ -483,10 +493,20 @@
   },
   {
    "template": "nationality",
-   "key": "Q3206955",
+   "key": "Q3379996",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "Michael Ricketts",
+    "player": "Darren Peacock",
+    "wikidata": "United Kingdom",
+    "datajs": "England"
+   }
+  },
+  {
+   "template": "nationality",
+   "key": "Q3380736",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Gavin Peacock",
     "wikidata": "United Kingdom",
     "datajs": "England"
    }
@@ -533,26 +553,6 @@
   },
   {
    "template": "nationality",
-   "key": "Q3379996",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Darren Peacock",
-    "wikidata": "United Kingdom",
-    "datajs": "England"
-   }
-  },
-  {
-   "template": "nationality",
-   "key": "Q3380736",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Gavin Peacock",
-    "wikidata": "United Kingdom",
-    "datajs": "England"
-   }
-  },
-  {
-   "template": "nationality",
    "key": "Q356480",
    "reason": "Wikidata and data.js disagree",
    "detail": {
@@ -573,20 +573,20 @@
   },
   {
    "template": "nationality",
-   "key": "Q372619",
+   "key": "Q3675448",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "John Curtis",
+    "player": "Chris Armstrong",
     "wikidata": "United Kingdom",
     "datajs": "England"
    }
   },
   {
    "template": "nationality",
-   "key": "Q3675448",
+   "key": "Q372619",
    "reason": "Wikidata and data.js disagree",
    "detail": {
-    "player": "Chris Armstrong",
+    "player": "John Curtis",
     "wikidata": "United Kingdom",
     "datajs": "England"
    }
@@ -913,22 +913,22 @@
   },
   {
    "template": "nationality",
-   "key": "Q7326866",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Richard Jobson",
-    "wikidata": "United Kingdom",
-    "datajs": "England"
-   }
-  },
-  {
-   "template": "nationality",
    "key": "Q731412",
    "reason": "Wikidata and data.js disagree",
    "detail": {
     "player": "Jobi McAnuff",
     "wikidata": "United Kingdom",
     "datajs": "Jamaica"
+   }
+  },
+  {
+   "template": "nationality",
+   "key": "Q7326866",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Richard Jobson",
+    "wikidata": "United Kingdom",
+    "datajs": "England"
    }
   },
   {
@@ -983,22 +983,22 @@
   },
   {
    "template": "nationality",
-   "key": "Q8991466",
-   "reason": "Wikidata and data.js disagree",
-   "detail": {
-    "player": "Paul Butler",
-    "wikidata": "United Kingdom",
-    "datajs": "Rep. of Ireland"
-   }
-  },
-  {
-   "template": "nationality",
    "key": "Q93391",
    "reason": "Wikidata and data.js disagree",
    "detail": {
     "player": "Glenn Murray",
     "wikidata": "United Kingdom",
     "datajs": "England"
+   }
+  },
+  {
+   "template": "nationality",
+   "key": "Q8991466",
+   "reason": "Wikidata and data.js disagree",
+   "detail": {
+    "player": "Paul Butler",
+    "wikidata": "United Kingdom",
+    "datajs": "Rep. of Ireland"
    }
   },
   {
@@ -1159,6 +1159,32 @@
     "wikidata": [
      "newcastle",
      "Q249643"
+    ]
+   }
+  },
+  {
+   "template": "current-club",
+   "key": "Q121903982",
+   "reason": "FPL and Wikidata disagree or Wikidata has more than one open spell",
+   "detail": {
+    "player": "Patrick Dorgu",
+    "fpl": "Manchester United",
+    "wikidata": [
+     "man-utd",
+     "Q210025"
+    ]
+   }
+  },
+  {
+   "template": "current-club",
+   "key": "Q26266244",
+   "reason": "FPL and Wikidata disagree or Wikidata has more than one open spell",
+   "detail": {
+    "player": "Noussair Mazraoui",
+    "fpl": "Manchester United",
+    "wikidata": [
+     "man-utd",
+     "Q81888"
     ]
    }
   },
